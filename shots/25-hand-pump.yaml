@@ -1,0 +1,61 @@
+# 5minfact shot file: Short 25, Hand pump.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 25
+name: Hand pump
+title: Hand pump zameen se paani kaise kheenchta hai?
+lane: A
+status: draft
+estimate:
+  seconds: 40
+  words: 128
+look:
+  subject: he is the man pumping with his whole body.
+  colour_code: the two valves are bright orange. Water is blue.
+  marks: the plate on the pump and the bucket.
+comment_trigger: a nostalgia prompt, when did you last work a hand pump and in which village. Place names pull replies from the same district.
+shots:
+- n: 1
+  start: 0
+  end: 5
+  line: Hand pump chalate waqt lagta hai aap paani kheench rahe ho. Par yeh paani ko UTHATA hai!
+  on_screen: 'Village square. He works a hand pump with his whole body, face red and sweat flying, and water gushes into a 5min bucket. A thought bubble shows him sucking on a giant straw, and a cross lands on it. Caption: UTHATA HAI!'
+  caption: UTHATA HAI!
+- n: 2
+  start: 5
+  end: 10
+  line: Pipe mein ek piston hai aur do valve, jo paani ko sirf upar jane dete hain.
+  on_screen: 'Cut-away pipe: a piston with an orange flap valve, and a second orange valve at the bottom. Arrows show that both open upward only.'
+- n: 3
+  start: 10
+  end: 17
+  line: Handle dabate hi piston uthkar upar ka paani nal tak pahunchata hai, aur neeche bani khali jagah mein naya paani bhar jata hai.
+  on_screen: 'Handle down: the piston rises and lifts the blue water above it to the spout. Below it the bottom valve opens and new water fills the space. (gush)'
+  sfx: [gush]
+- n: 4
+  start: 17
+  end: 22
+  line: Piston neeche aate hi tale ka valve band, piston ka valve khula, aur paani uske upar.
+  on_screen: 'Handle up: the piston sinks, the bottom valve shuts, the piston''s own valve opens and the water slips above the piston. (clack)'
+  sfx: [clack]
+- n: 5
+  start: 22
+  end: 26
+  line: Lekin aise paani sirf saat-aath metre gehrai se aa sakta hai,
+  on_screen: A ruler beside a shallow well stops at 7 to 8 m. Below that mark he pumps like mad and nothing comes out.
+- n: 6
+  start: 26
+  end: 33
+  line: isiliye India Mark II ka piston neeche paani ke andar hi hota hai, aur pachaas se assi metre gehrai se paani uthata hai!
+  on_screen: 'The India Mark II in full section: a long rod runs down a deep bore to a piston sitting under the water. The camera rides the rod down past 50 m to 80 m, and he is gobsmacked by the depth.'
+- n: 7
+  start: 33
+  end: 36
+  line: Yahi duniya ka sabse zyada chalne wala hand pump hai.
+  on_screen: A globe sprouts the same pump in village after village. A No. 1 badge spins. (ding)
+  sfx: [ding]
+- n: 8
+  start: 36
+  end: 40
+  line: Aakhri baar hand pump kab chalaya tha? Gaon ka naam bhi likhna!
+  on_screen: 'End card: he drinks from the pump with cupped hands beside a blank village signboard. Kyun flips to an exclamation mark.'
+  end_card: true

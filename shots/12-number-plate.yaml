@@ -1,0 +1,62 @@
+# 5minfact shot file: Short 12, Number plate.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 12
+name: Number plate
+title: Gaadiyon ki number plate alag-alag rang ki kyun hoti hai?
+lane: C
+status: draft
+estimate:
+  seconds: 33
+  words: 108
+look:
+  subject: he is the bored driver stuck in the jam.
+  colour_code: the plates carry the colours, so keep the vehicles themselves in muted tones. No orange accent in this Short.
+  marks: his 5MIN MOTORS car and the 5MIN RENTALS counter in shot 4.
+  notes:
+  - 'Plates: every plate carries made-up characters built around 5MIN, never a real registration. The embassy car flies plain pennants, not real flags.'
+comment_trigger: asks which rare plate viewers have spotted and where, a bragging prompt.
+shots:
+- n: 1
+  start: 0
+  end: 5
+  line: Traffic mein phanse ho? To number plate ka rang dekh kar batao, gaadi kiski hai!
+  on_screen: He is stuck in a jam in his 5MIN MOTORS car, cheek on the steering wheel. The plates of the cars ahead light up one by one; he sits up and a detective's hat drops onto his head.
+- n: 2
+  start: 5
+  end: 8
+  line: Safed plate par kaale akshar hon, to yeh aapki-hamari private gaadi hai.
+  on_screen: White plate, black characters, on a family hatchback. A family waves from inside. (ding)
+  sfx: [ding]
+- n: 3
+  start: 8
+  end: 12
+  line: Peeli plate dikhe, to gaadi commercial hai, jaise taxi, bus ya truck.
+  on_screen: Yellow plate, black characters, on a taxi, a bus and a truck lined up in a row. (ding)
+  sfx: [ding]
+- n: 4
+  start: 12
+  end: 17
+  line: Kaali plate par peele akshar hon, to yeh kiraye par khud chalane wali gaadi hai.
+  on_screen: Black plate, yellow characters, on a self-drive rental. A customer is handed the keys at a 5MIN RENTALS counter.
+- n: 5
+  start: 17
+  end: 21
+  line: 'Hari plate electric gaadi ki hoti hai: akshar safed to private, peele to commercial.'
+  on_screen: Green plate on an electric car at a charger. The characters flip white, then yellow, with a label for each.
+- n: 6
+  start: 21
+  end: 24
+  line: Neeli plate videshi rajdooton ki gaadiyon par lagti hai,
+  on_screen: Blue plate on a long diplomatic car with small pennants on the bonnet. He straightens his collar.
+- n: 7
+  start: 24
+  end: 29
+  line: aur kaali plate par upar ki taraf teer ho, to samajh jao yeh fauj ki gaadi hai!
+  on_screen: Black plate with a small upward arrow before the number, on an army truck. He snaps a nervous salute. (boom)
+  sfx: [boom]
+- n: 8
+  start: 29
+  end: 33
+  line: 'Ab batao: inmein se sabse rare plate aapne kaun si dekhi hai, aur kahan?'
+  on_screen: 'End card: he holds up a bingo card of the six plate colours with one ticked. Kyun flips to an exclamation mark.'
+  end_card: true

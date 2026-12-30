@@ -1,0 +1,66 @@
+# 5minfact shot file: Short 2, Pyaaz ke aansu.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 2
+name: Pyaaz ke aansu
+title: Pyaaz kaatne par aansu kyun aate hain?
+lane: B
+status: draft
+estimate:
+  seconds: 38
+  words: 122
+look:
+  subject: he is the cook at the chopping board. He bawls on the first chop and howls when the gas reaches his eyes in shot 5.
+  colour_code: the gas is bright orange from the moment it forms until the tears wash it away.
+  marks: the 5MIN KITCHEN sign and his apron.
+comment_trigger: line 1 flips the blame onto the viewer's own brain, and the last line asks for their onion trick, which everyone has an opinion on.
+shots:
+- n: 1
+  start: 0
+  end: 5
+  line: Pyaaz kaat-te hi aankhon se nadiyan? Par aapko pyaaz nahi, aapka apna dimaag rula raha hai!
+  on_screen: '5MIN KITCHEN. One chop and he bawls: twin tear fountains flood the counter. An arrow swings from the onion to his own head. Caption: PYAAZ KA BADLA!'
+  caption: PYAAZ KA BADLA!
+- n: 2
+  start: 5
+  end: 8
+  line: Kyunki saabut pyaaz mein aansu wali gas hoti hi nahi.
+  on_screen: 'A whole onion sits on the board looking innocent. He sniffs it nose to skin: nothing. He shrugs.'
+- n: 3
+  start: 8
+  end: 13
+  line: Lekin chaaku chalte hi cells phat-te hain, aur andar band do enzyme azaad ho jate hain.
+  on_screen: 'Zoom into the cut: cells burst like water balloons under the blade, and two little enzyme characters climb out of the wreckage. (pops)'
+  sfx: [pops]
+- n: 4
+  start: 13
+  end: 18
+  line: Pehla ek sulphur wala acid banata hai, jise doosra turant gas mein badal deta hai.
+  on_screen: Enzyme one stamps out an acid blob. Enzyme two slaps it and it puffs into orange gas. (hiss)
+  sfx: [hiss]
+- n: 5
+  start: 18
+  end: 23
+  line: Yahi gas aankhon ke paani se milkar phir acid ban jati hai. Aankhon mein jaise aag!
+  on_screen: The orange gas snakes up to his eye, meets the tear film and turns back into acid. His eyes go red with flames in the pupils, and he howls.
+- n: 6
+  start: 23
+  end: 26
+  line: 'Ghabraya dimaag hukm deta hai: aansu bahao, ise dho daalo!'
+  on_screen: Inside his head, a panicking control room slams a lever marked AANSU. Sprinklers go off. (alarm)
+  sfx: [alarm]
+- n: 7
+  start: 26
+  end: 29
+  line: Asal mein yeh pyaaz ka hathiyar hai, jaanwaron se bachne ke liye,
+  on_screen: A goat bites an onion in a field, gets the orange puff in the face and bolts in tears. The onion looks smug.
+- n: 8
+  start: 29
+  end: 34
+  line: aur vaigyanik doosra enzyme band karke bina aansu wali pyaaz bhi bana chuke hain.
+  on_screen: 'Lab bench: a scientist flips the switch on enzyme two to off. He chops the new onion dry-eyed and grins.'
+- n: 9
+  start: 34
+  end: 38
+  line: 'Tab tak batao: aapka jugaad kya hai? Chashma, paani, ya bas rote raho?'
+  on_screen: 'End card: he tries every fix at once, swimming goggles on and a bowl of water beside him, and still cries. Kyun flips to an exclamation mark.'
+  end_card: true

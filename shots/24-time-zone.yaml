@@ -1,0 +1,64 @@
+# 5minfact shot file: Short 24, Time zone.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 24
+name: Time zone
+title: Bharat mein sirf ek hi time zone kyun hai?
+lane: C
+status: draft
+estimate:
+  seconds: 40
+  words: 128
+look:
+  subject: he is the same man waking up in Arunachal and in Gujarat.
+  colour_code: the line that sets the time is a bright orange beam, and the tea garden's clock hand that runs an hour ahead in shot 6 is bright orange.
+  marks: the 5MIN OFFICE shutter in shot 5.
+  notes:
+  - 'Map: shots 2 and 3 put India on screen. Use an official Survey of India outline and never a freehand border.'
+comment_trigger: a yes-or-no policy question with real proposals behind both answers. The script gives dates and takes no side.
+shots:
+- n: 1
+  start: 0
+  end: 7
+  line: Arunachal mein suraj Gujarat se kareeb dedh ghanta pehle nikalta hai, phir bhi dono ki ghadi mein ek hi time. Kyun?
+  on_screen: 'Split screen. In Arunachal he is blasted awake by sunrise through the window, eyes popped. In Gujarat he still snores in the dark. Both wall clocks show the same time. Kyun sting: KYUN?'
+  sting: KYUN?
+- n: 2
+  start: 7
+  end: 10
+  line: Bharat poorab se paschim tak kareeb teen hazaar kilometre chauda hai,
+  on_screen: An outline of India. A tape measure stretches from east to west and reads about 3,000 km. (zip)
+  sfx: [zip]
+- n: 3
+  start: 10
+  end: 15
+  line: 'par poore desh ki ghadi ek hi rekha se chalti hai: 82.5 degree, Mirzapur ke paas.'
+  on_screen: An orange beam drops down the outline at 82.5 degrees east, through a pin marked Mirzapur. One big clock hangs on the beam.
+- n: 4
+  start: 15
+  end: 20
+  line: 'Pehle aisa nahi tha: Calcutta ka apna time 1948 tak chala, Bombay ka 1955 tak.'
+  on_screen: Two old city clocks. The Calcutta clock stops under a 1948 stamp and the Bombay clock under a 1955 stamp. (stamp, stamp)
+  sfx: [stamp, stamp]
+- n: 5
+  start: 20
+  end: 26
+  line: Iski keemat Northeast chukata hai, jahan garmi mein suraj subah chaar baje nikal aata hai aur daftar das baje khulte hain!
+  on_screen: 'Northeast: the sun comes up at 4 am. He sits outside a shuttered 5MIN OFFICE, wilting as the hours pass, until the shutter rolls up at 10.'
+- n: 6
+  start: 26
+  end: 31
+  line: 'Isiliye Assam ke chai bagaan apni ghadi ek ghanta aage rakhte hain: Chai Bagaan Time.'
+  on_screen: 'A tea garden in Assam. Workers pluck leaves and the orange hand of the garden clock is pushed one hour ahead. Label: CHAI BAGAAN TIME.'
+  label: CHAI BAGAAN TIME
+- n: 7
+  start: 31
+  end: 36
+  line: Do time zone ka sujhav kai baar aaya, par 2019 mein sarkar ne mana kar diya.
+  on_screen: 'A file marked TWO TIME ZONES lands on a government desk again and again. In 2019 a stamp comes down on it: NO. (stamp)'
+  sfx: [stamp]
+- n: 8
+  start: 36
+  end: 40
+  line: 'Ab aap batao: Bharat mein do time zone hone chahiye? Haan ya na?'
+  on_screen: 'End card: he stands between two clocks with his arms spread, looking from one to the other. Kyun flips to an exclamation mark.'
+  end_card: true

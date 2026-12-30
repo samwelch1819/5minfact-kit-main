@@ -1,0 +1,66 @@
+# 5minfact shot file: Short 7, Petrol nozzle.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 7
+name: Petrol nozzle
+title: Petrol pump ka nozzle tank bharte hi apne aap kaise band hota hai?
+lane: A
+status: draft
+estimate:
+  seconds: 38
+  words: 121
+look:
+  subject: he is the scooter rider at the pump.
+  colour_code: the sensing tube, the diaphragm and the latch are bright orange. Fuel is amber and air is pale blue.
+  marks: the 5MIN PETROLEUM canopy, the pump and the attendant's cap.
+comment_trigger: the ending splits viewers into two camps, those who ask for a little more after the auto-cut and those who don't. The script takes no side on it.
+shots:
+- n: 1
+  start: 0
+  end: 6
+  line: Tank full hote hi petrol apne aap ruk jata hai. Pump wala nahi rokta, nozzle khud rukta hai!
+  on_screen: 5MIN PETROLEUM. He sits on his scooter while the attendant looks away, chatting. The nozzle clicks off by itself (thock). Both of them stare at it and his eyes pop.
+  sfx: [thock]
+- n: 2
+  start: 6
+  end: 9
+  line: 'Na sensor, na wire: yeh poora khel hawa ka hai.'
+  on_screen: 'X-ray view of the nozzle: he hunts through it with a magnifying glass for a chip or a wire. A cross on each. A puff of air blows his hair back.'
+- n: 3
+  start: 9
+  end: 14
+  line: Nozzle ki nok par ek chhota chhed hota hai, jisse ek patli nali handle tak jati hai.
+  on_screen: 'Close on the tip of the spout: a tiny hole lights up orange, and an orange tube runs from it up into the handle.'
+- n: 4
+  start: 14
+  end: 19
+  line: Tez behta petrol ek tang raaste se guzarte hue isi nali se hawa kheenchta rehta hai.
+  on_screen: Amber fuel rushes through a narrow throat inside the nozzle, and pale-blue air is sucked down the orange tube into the stream. (rushing)
+  sfx: [rushing]
+- n: 5
+  start: 19
+  end: 23
+  line: Lekin tank bharte hi petrol us chhed ko dhak deta hai, aur hawa band!
+  on_screen: Inside the tank the amber level rises and covers the hole. The blue air flow stops dead. (gulp)
+  sfx: [gulp]
+- n: 6
+  start: 23
+  end: 27
+  line: Nali mein achanak vacuum banta hai, jo ek jhilli ko kheenchta hai…
+  on_screen: The orange tube caves in under the suction and pulls an orange diaphragm inside the handle.
+- n: 7
+  start: 27
+  end: 30
+  line: …aur jhilli ek lever ko chhuda deti hai. Khat! Petrol band.
+  on_screen: The diaphragm trips the orange latch and the trigger springs back. KHAT fills the screen and the flow stops. (thock)
+  sfx: [thock]
+- n: 8
+  start: 30
+  end: 33
+  line: Yaani bina bijli ki ek purani mechanical tarkeeb.
+  on_screen: The nozzle takes a bow in a tiny old-fashioned top hat, with a no-battery badge spinning beside it. He slow-claps.
+- n: 9
+  start: 33
+  end: 38
+  line: 'Ab sach batao: auto-cut ke baad bhi ''thoda aur daal do'' bolte ho ya nahi?'
+  on_screen: 'End card: he holds up two fingers, begging for a little more, and the attendant stares back deadpan. Kyun flips to an exclamation mark.'
+  end_card: true

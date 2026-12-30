@@ -1,0 +1,67 @@
+# 5minfact shot file: Short 6, Milestone ke rang.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 6
+name: Milestone ke rang
+title: Highway ke milestone alag-alag rang ke kyun hote hain?
+lane: C
+status: draft
+estimate:
+  seconds: 27
+  words: 88
+look:
+  subject: he is the driver who has lost his map.
+  colour_code: the painted tops are the subject, so keep other strong colours out of every frame. Orange appears only on the village-road stone.
+  marks: his 5MIN MOTORS car, and the stone in shot 7 reads 5MINPUR 12 km.
+  notes:
+  - 'Labels: the road type appears under each stone as it is named.'
+comment_trigger: a memory test, the colour of the stone nearest your home without looking, invites guesses and corrections. The colour code is still loosely sourced, so check it first.
+shots:
+- n: 1
+  start: 0
+  end: 5
+  line: Highway par network gaya, map band? Ghabrao mat, sadak khud bata degi ki aap kahan ho!
+  on_screen: 'He drives his 5MIN MOTORS car down an empty highway. The phone map goes blank: no network. He panics, sweat flying, and then the road itself grows a speech bubble.'
+- n: 2
+  start: 5
+  end: 8
+  line: 'Bas kinare ka milestone dekho: uska rang hi code hai.'
+  on_screen: He brakes hard beside a milestone and leans out of the window. The coloured top of the stone pulses. (screech)
+  sfx: [screech]
+- n: 3
+  start: 8
+  end: 11
+  line: Upar peela ho, to aap National Highway par ho.
+  on_screen: 'A yellow-topped stone. Behind it a wide multi-lane highway unrolls. Label: NATIONAL HIGHWAY. (ding)'
+  label: NATIONAL HIGHWAY
+  sfx: [ding]
+- n: 4
+  start: 11
+  end: 14
+  line: Hara ho, to State Highway, jise rajya sarkar sambhalti hai.
+  on_screen: 'A green-topped stone. A two-lane road runs past a state assembly building. Label: STATE HIGHWAY. (ding)'
+  label: STATE HIGHWAY
+  sfx: [ding]
+- n: 5
+  start: 14
+  end: 17
+  line: Neela ya kaala ho, to kisi shehar ya zile ki sadak,
+  on_screen: 'Blue-topped and black-topped stones side by side, a city flyover behind one and a district road behind the other. Label: CITY OR DISTRICT ROAD.'
+  label: CITY OR DISTRICT ROAD
+- n: 6
+  start: 17
+  end: 20
+  line: aur narangi ho, to gaon ki sadak.
+  on_screen: 'An orange-topped stone on a narrow road through fields as a tractor passes. Label: VILLAGE ROAD. (ding)'
+  label: VILLAGE ROAD
+  sfx: [ding]
+- n: 7
+  start: 20
+  end: 23
+  line: Neeche ka safed hissa agle shehar ki doori batata hai.
+  on_screen: 'Zoom on the white lower half of a stone: 5MINPUR 12 km. He reads it, wipes his forehead and relaxes.'
+- n: 8
+  start: 23
+  end: 27
+  line: 'Ab test: ghar ke sabse paas wala milestone kis rang ka hai? Bina dekhe batao!'
+  on_screen: 'End card: he covers his eyes with one hand and guesses, with the four coloured stones lined up behind him. Kyun flips to an exclamation mark.'
+  end_card: true

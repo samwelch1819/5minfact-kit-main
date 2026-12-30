@@ -1,0 +1,64 @@
+# 5minfact shot file: Short 19, Pressure cooker.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 19
+name: Pressure cooker
+title: Pressure cooker ki seeti kaise kaam karti hai?
+lane: A
+status: draft
+estimate:
+  seconds: 39
+  words: 127
+look:
+  subject: he is the man napping beside the stove.
+  colour_code: the weight on the vent is bright orange. Steam is white.
+  marks: the 5MIN KITCHEN sign and the cooker's lid.
+comment_trigger: 'the kitchen fight every home has: how many whistles for rice. Two, three and four will each have defenders.'
+shots:
+- n: 1
+  start: 0
+  end: 6
+  line: Cooker ki seeti khana pakne ka alarm nahi, cooker ki SAANS hai, aur yeh na le to khatra!
+  on_screen: 5MIN KITCHEN. He naps beside the stove. The cooker whistles (shriek) and he launches off his stool in terror. The cooker has a face and pants like a runner.
+  sfx: [shriek]
+- n: 2
+  start: 6
+  end: 11
+  line: Dhakkan band hote hi rubber ki gasket cooker ko seal kar deti hai, aur bhaap andar qaid.
+  on_screen: 'Cut-away cooker: the lid twists shut, a rubber ring squashes tight, and white steam swirls inside, banging on the walls with nowhere to go.'
+- n: 3
+  start: 11
+  end: 17
+  line: Dabaav baahar se lagbhag dugna ho jata hai, aur paani sau nahi, kareeb ek sau ikkis degree par ubalta hai!
+  on_screen: A pressure gauge climbs to double. A thermometer in the water pushes past 100 and stops near 121. The bubbles look furious.
+- n: 4
+  start: 17
+  end: 20
+  line: Isiliye daal-chawal teen guna tak jaldi pakte hain.
+  on_screen: 'Split-screen race: an open pot with a snail for a timer, the cooker with a rocket. The cooker''s dal and rice are done while the pot still simmers.'
+- n: 5
+  start: 20
+  end: 22
+  line: Lekin dabaav badhta hi rahe, to khatra,
+  on_screen: The cooker swells like a balloon, rivets creaking. He hides behind the fridge, sweating.
+- n: 6
+  start: 22
+  end: 27
+  line: 'aur yahin kaam aata hai dhakkan par baitha wazan: bhaap ka zor badhte hi yeh uth jata hai…'
+  on_screen: 'Close on the lid: the orange weight sits on the vent. Steam pushes from below, and the weight lifts and dances.'
+- n: 7
+  start: 27
+  end: 31
+  line: …bhaap nikalti hai, seeti bajti hai, aur wazan wapas baith jata hai.
+  on_screen: White steam jets out (whistle), the weight drops back onto the vent and the cooker sighs with relief.
+  sfx: [whistle]
+- n: 8
+  start: 31
+  end: 35
+  line: Aur ek alag safety valve hadd paar hone par bhaap nikaal deta hai.
+  on_screen: A small plug on the lid, labelled SAFETY VALVE, pops and vents a thin jet. A shield icon gets a tick.
+- n: 9
+  start: 35
+  end: 39
+  line: 'Ab desh ka sabse bada jhagda: chawal kitni seeti mein? Do, teen, ya chaar?'
+  on_screen: 'End card: three relatives hold up two, three and four fingers, all shouting, with him and the cooker in the middle. Kyun flips to an exclamation mark.'
+  end_card: true

@@ -1,0 +1,54 @@
+# 5minfact shot file: Short 23, Ice cream sir dard.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 23
+name: Ice cream sir dard
+title: Ice cream jaldi khane par sir mein dard kyun hota hai?
+lane: B
+status: draft
+estimate:
+  seconds: 33
+  words: 105
+look:
+  subject: he is the man who swallows the scoop whole.
+  colour_code: the pain signal on the nerve is bright orange. Cold is blue and blood vessels are red.
+  marks: the 5MIN ICE CREAM cart and his cup.
+comment_trigger: gives a fix to try, tongue on the roof of the mouth, and asks viewers to report whether it worked.
+shots:
+- n: 1
+  start: 0
+  end: 8
+  line: Ice cream ka bada tukda nigla, aur sir mein aisa dard jaise hathauda pada ho! Ise brain freeze kehte hain, par dimaag thanda hota hi nahi.
+  on_screen: 5MIN ICE CREAM cart. He swallows a huge scoop in one go. A cartoon hammer lands on his forehead (thock), his eyes cross and he clutches his head and bawls. A brain wrapped in a scarf appears and gets a cross.
+  sfx: [thock]
+- n: 2
+  start: 8
+  end: 11
+  line: Thandi ice cream aapke taalu ko achanak thanda kar deti hai,
+  on_screen: 'Side view of his mouth: the blue scoop presses on the roof of the mouth and a blue chill spreads across it.'
+- n: 3
+  start: 11
+  end: 17
+  line: to shareer wahan ki khoon ki naliyan turant sikod deta hai, aur agle hi pal phir phaila deta hai.
+  on_screen: The red vessels above the palate squeeze thin, then snap wide open again. (boing)
+  sfx: [boing]
+- n: 4
+  start: 17
+  end: 24
+  line: Maana jata hai ki isi jhatke se paas ki nas dard ka signal bhejti hai, jo maathe se judi hai,
+  on_screen: A nerve beside the vessels lights up orange and the signal runs along it to his forehead. A small tag on the arrow reads MAANA JATA HAI.
+- n: 5
+  start: 24
+  end: 26
+  line: isiliye dard taalu mein nahi, maathe mein hota hai.
+  on_screen: 'A map of his face: an arrow starts at the palate but the pain star lands on the forehead. He points at it, confused.'
+- n: 6
+  start: 26
+  end: 29
+  line: 'Ilaaj aasan hai: jeebh ya angootha taalu par daba do.'
+  on_screen: He presses his tongue, then a thumb, to the roof of his mouth. The blue patch warms to pink, the pain star fades and he sighs.
+- n: 7
+  start: 29
+  end: 33
+  line: 'Agli baar try karna, aur batana: kaam kiya ya nahi?'
+  on_screen: 'End card: he eyes a second scoop with his thumb at the ready. Kyun flips to an exclamation mark.'
+  end_card: true

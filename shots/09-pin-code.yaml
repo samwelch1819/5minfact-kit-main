@@ -1,0 +1,62 @@
+# 5minfact shot file: Short 9, PIN code.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 9
+name: PIN code
+title: PIN code ke 6 ank kya batate hain?
+lane: C
+status: draft
+estimate:
+  seconds: 37
+  words: 118
+look:
+  subject: he is the letter writer.
+  colour_code: the six boxes are bright orange, and each one lights up as its digit is explained.
+  marks: the letterbox and the postman's bag.
+  notes:
+  - 'Map: shots 1, 3, 4 and 6 put India on screen. Use an official Survey of India outline and never a freehand border.'
+comment_trigger: a zone battle. Viewers post only the first digit of their PIN, never the full code, and each zone tries to win the count.
+shots:
+- n: 1
+  start: 0
+  end: 4
+  line: Aapka PIN code sirf chhe ank nahi, poore Bharat ka naksha hai!
+  on_screen: He writes an address on an envelope. The six orange PIN boxes lift off the paper and unfold into a map of India. He is gobsmacked. (whoosh)
+  sfx: [whoosh]
+- n: 2
+  start: 4
+  end: 8
+  line: 15 August 1972 ko daak vibhag ne desh ko inhi chhe anko mein baant diya.
+  on_screen: 'A calendar page: 15 August 1972. A postal clerk rules lines across a big paper map with a marker. (stamp)'
+  sfx: [stamp]
+- n: 3
+  start: 8
+  end: 14
+  line: 'Pehla ank zone batata hai: desh mein nau zone hain, aur nauvan sirf fauj ki daak ke liye!'
+  on_screen: Box one glows and the map splits into eight coloured zones. Then a ninth badge pops up wearing an army cap, and he salutes it.
+- n: 4
+  start: 14
+  end: 17
+  line: Doosra ank us zone ka up-kshetra batata hai, teesra sorting district,
+  on_screen: 'Boxes two and three glow in turn: the view zooms from the zone to a sub-region, then to one sorting district.'
+- n: 5
+  start: 17
+  end: 21
+  line: aur aakhri teen ank chitthi ko seedhe aapke daakghar tak le jate hain.
+  on_screen: Boxes four to six glow and the zoom dives to one post office with a 5min letterbox. His letter drops in. (thock)
+  sfx: [thock]
+- n: 6
+  start: 21
+  end: 26
+  line: 'Jaise 403001: chaar yaani paschim, 403 yaani Goa, aur 001 yaani Panaji ka bada daakghar.'
+  on_screen: '403001 types itself digit by digit: the west zone lights up, then Goa, then a pin drops on Panaji''s head post office.'
+- n: 7
+  start: 26
+  end: 31
+  line: Aur mazedaar baat, Antarctica mein Bharat ke Maitri station ka PIN bhi yahi hai. 403001!
+  on_screen: The camera whips south off the map to Antarctica. A penguin postman hands him a letter outside Maitri station and he shivers, gobsmacked.
+- n: 8
+  start: 31
+  end: 37
+  line: 'Ab zone ki jung: apne PIN ka sirf pehla ank comment karo, dekhte hain kaun sa zone jeet-ta hai!'
+  on_screen: 'End card: nine numbered teams in a tug of war while he holds up a scoreboard. Kyun flips to an exclamation mark.'
+  end_card: true

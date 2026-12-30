@@ -1,0 +1,59 @@
+# 5minfact shot file: Short 20, Sikudi ungliyan.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 20
+name: Sikudi ungliyan
+title: Paani mein der tak rehne par ungliyan kyun sikud jati hain?
+lane: B
+status: draft
+estimate:
+  seconds: 38
+  words: 123
+look:
+  subject: he is the man in the bathtub.
+  colour_code: the nerve signal is bright orange. Water is blue and blood vessels are red.
+  marks: the rubber duck and the soap bar.
+comment_trigger: line 1 states the common belief and calls it wrong, and the ending is a bug-or-feature vote.
+shots:
+- n: 1
+  start: 0
+  end: 6
+  line: Der tak paani mein rehne par ungliyan kishmish ban jati hain. Aap sochte ho chamdi ne paani sokh liya? Galat!
+  on_screen: 'He soaks in a bathtub with a 5min rubber duck, lifts his hands and screams: his fingertips have turned into raisins. A cartoon finger soaks up blue water like a sponge and gets a big cross. (buzz)'
+  sfx: [buzz]
+- n: 2
+  start: 6
+  end: 12
+  line: Saboot yeh hai ki jinki ungli ki nas kharab hoti hai, unki ungliyan paani mein sikudti hi nahin.
+  on_screen: Two hands in a bowl of blue water. One wrinkles. The other, with its nerve drawn as a snipped wire, stays smooth.
+- n: 3
+  start: 12
+  end: 15
+  line: Yaani yeh kaam aapka nervous system khud karta hai!
+  on_screen: An orange signal runs from his brain down his arm to the fingertips. The brain wears a foreman's helmet.
+- n: 4
+  start: 15
+  end: 20
+  line: Woh khoon ki naliyon ko sikodta hai, jisse chamdi andar khinchti hai aur jhurriyan ban jati hain.
+  on_screen: 'Fingertip cross-section: the red vessels squeeze narrow, the pulp shrinks and the skin above folds into ridges.'
+- n: 5
+  start: 20
+  end: 26
+  line: Par kyun? 2013 ke ek prayog mein logon se geeli goliyan uthwayi gayin, aur sikudi ungliyon se kaam tez hua!
+  on_screen: 'Kyun sting: KYUN? Then a lab table, 2013: he races himself moving wet marbles between bowls. Smooth fingers fumble and drop them, wrinkled fingers win. A stopwatch stops.'
+  sting: KYUN?
+- n: 6
+  start: 26
+  end: 30
+  line: Kyunki yeh jhurriyan tyre ki dhaariyon ki tarah paani ko baahar nikaal deti hain.
+  on_screen: A wrinkled fingertip presses on glass and blue water runs out along the grooves. Beside it a tyre tread does the same on a wet road.
+- n: 7
+  start: 30
+  end: 35
+  line: Isiliye maana jata hai ki yeh kharabi nahi, geeli cheezon ke liye bani pakad hai.
+  on_screen: He catches a slippery bar of 5min soap one-handed and holds it up like a trophy, smug.
+- n: 8
+  start: 35
+  end: 38
+  line: To yeh shareer ka bug hai ya feature? Aapka vote?
+  on_screen: 'End card: two big buttons, BUG and FEATURE, and his wrinkled finger hovering between them. Kyun flips to an exclamation mark.'
+  end_card: true

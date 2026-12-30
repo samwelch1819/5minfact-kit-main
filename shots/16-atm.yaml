@@ -1,0 +1,70 @@
+# 5minfact shot file: Short 16, ATM.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 16
+name: ATM
+title: ATM note kaise ginta hai?
+lane: A
+status: draft
+estimate:
+  seconds: 38
+  words: 124
+look:
+  subject: he is the customer hoping for a bonus note.
+  colour_code: the pick rollers, the thickness sensor and the diverter flap are bright orange.
+  marks: the 5MIN BANK sign and the ATM screen.
+  notes:
+  - 'Notes stay plain: pastel rectangles with no portrait, numerals or emblem. A lookalike banknote is best kept off screen.'
+comment_trigger: asks for the viewer's own ATM mishap, a short count or a torn note, and what they did about it. No bank is named.
+shots:
+- n: 1
+  start: 0
+  end: 6
+  line: ATM galti se do chipke note kyun nahi de deta? Kyunki woh sirf ginta nahi, har note ko NAAPTA hai!
+  on_screen: 'He stands at a 5MIN BANK ATM dreaming of two stuck notes coming out as one, rupee signs in his eyes. The ATM slaps the dream away with a tiny ruler. Caption: NAAPTA HAI!'
+  caption: NAAPTA HAI!
+- n: 2
+  start: 6
+  end: 11
+  line: Andar alag-alag dibbe hain, cassette, aur har ek mein ek hi tarah ke note.
+  on_screen: 'The front of the ATM swings open: four drawers stacked inside, each full of one kind of note. Label: CASSETTE.'
+  label: CASSETTE
+- n: 3
+  start: 11
+  end: 15
+  line: 'Aap rakam daalte ho, to machine tay karti hai: kis cassette se kitne note.'
+  on_screen: He types an amount. A little brain inside the machine does sums on a blackboard and points at two drawers.
+- n: 4
+  start: 15
+  end: 18
+  line: Phir roller note kheenchte hain, ek baar mein sirf ek,
+  on_screen: Orange rollers spin and peel the top note off a stack, one at a time. (clicks)
+  sfx: [clicks]
+- n: 5
+  start: 18
+  end: 22
+  line: aur har note ek sensor se guzarta hai, jo uski motai naapta hai.
+  on_screen: Each note passes between two orange sensor wheels with a gauge needle above them.
+- n: 6
+  start: 22
+  end: 25
+  line: Motai ek note jitni ho, to note aage badhta hai.
+  on_screen: 'A single note: the needle sits in the green and the note carries on up the belt. (ding)'
+  sfx: [ding]
+- n: 7
+  start: 25
+  end: 31
+  line: Lekin motai zyada ho, yaani do note chipke hain, to ATM unhe seedha reject bin mein gira deta hai.
+  on_screen: 'Two stuck notes: the needle swings to red, an orange flap flips and the pair drops into a bin marked REJECT. He watches his dream fall in and bawls. (buzz)'
+  sfx: [buzz]
+- n: 8
+  start: 31
+  end: 35
+  line: Ginti poori hote hi gaddi upar aati hai aur darwaza khulta hai.
+  on_screen: The counted bundle rides up, the shutter opens and the cash slides out into his hands. (whirr)
+  sfx: [whirr]
+- n: 9
+  start: 35
+  end: 38
+  line: 'Phir bhi batao: ATM se kabhi kam ya phata note nikla hai?'
+  on_screen: 'End card: he holds up a note that is torn and taped together, squinting at it. Kyun flips to an exclamation mark.'
+  end_card: true

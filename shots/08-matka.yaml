@@ -1,0 +1,59 @@
+# 5minfact shot file: Short 8, Matka.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 8
+name: Matka
+title: Matke ka paani bina bijli ke thanda kaise rehta hai?
+lane: B
+status: draft
+estimate:
+  seconds: 34
+  words: 109
+look:
+  subject: he is the man melting in the summer heat.
+  colour_code: the heat leaving the water is bright orange. Water is blue and vapour is white.
+  marks: the magnet on the fridge door and the cloth under the matka.
+comment_trigger: Team Matka against Team Fridge, a pick-a-side ending with no wrong answer.
+shots:
+- n: 1
+  start: 0
+  end: 4
+  line: Fridge bijli khata hai, matka kuch nahi, phir bhi paani thanda! Kaise?
+  on_screen: 'Peak summer and he is melting into a puddle. A fridge with a spinning electricity meter on one side, an unplugged matka on the other. He drinks from the matka and frost forms on his hair: gobsmacked. Kyun sting: KAISE?'
+  sting: KAISE?
+- n: 2
+  start: 4
+  end: 8
+  line: Raaz uski deewar mein hai, kyunki mitti mein hazaron baareek chhed hote hain.
+  on_screen: 'Zoom into the clay wall: thousands of tiny tunnels, like a sponge.'
+- n: 3
+  start: 8
+  end: 13
+  line: Inse paani dheere-dheere ris kar baahar ki satah par aata hai, isiliye matka hamesha geela dikhta hai.
+  on_screen: Blue droplets squeeze through the tunnels and bead on the outside. The pot looks as if it is sweating.
+- n: 4
+  start: 13
+  end: 17
+  line: Baahar ki garm hawa is paani ko bhaap bana kar uda deti hai.
+  on_screen: Hot wind blows across the pot and the beads lift off as white vapour. (whoosh)
+  sfx: [whoosh]
+- n: 5
+  start: 17
+  end: 23
+  line: Par bhaap banne ke liye garmi chahiye, aur woh garmi andar ke paani se hi kheenchi jati hai!
+  on_screen: Every puff of vapour leaves carrying an orange heat packet pulled out of the blue water inside. A thermometer in the pot drops.
+- n: 6
+  start: 23
+  end: 26
+  line: Garmi nikli to paani thanda, bilkul paseena sookhne ki tarah.
+  on_screen: 'Cut to him sweating in front of a fan: the sweat lifts off with the same orange packets, and he sighs, cooled.'
+- n: 7
+  start: 26
+  end: 29
+  line: Aur yeh tarkeeb Bharat mein teen hazaar saal se bhi purani hai.
+  on_screen: An ancient potter at a wheel with a row of pots. A year counter rolls back past 3,000.
+- n: 8
+  start: 29
+  end: 34
+  line: 'To faisla aapka: Team Matka ya Team Fridge? Comment mein likho, aur wajah bhi.'
+  on_screen: 'End card: a tug of war, him pulling for the matka against a fridge with arms. Kyun flips to an exclamation mark.'
+  end_card: true

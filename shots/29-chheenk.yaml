@@ -1,0 +1,57 @@
+# 5minfact shot file: Short 29, Chheenk.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 29
+name: Chheenk
+title: Chheenkte waqt aankhein kyun band ho jati hain?
+lane: B
+status: draft
+estimate:
+  seconds: 26
+  words: 85
+look:
+  subject: he is the man about to sneeze.
+  colour_code: the brain's reflex signal is bright orange.
+  marks: the tissue box.
+  notes:
+  - 'Keep shot 1 cartoonish: the flying eyes are a comic drawing inside a thought bubble, never shown on a real face.'
+comment_trigger: busts a childhood scare and sets a harmless challenge, try to sneeze with your eyes open and report back.
+shots:
+- n: 1
+  start: 0
+  end: 5
+  line: 'Bachpan mein suna hoga: aankh khuli rakh kar chheenka, to aankhein baahar aa jayengi! Yeh jhooth hai,'
+  on_screen: 'Schoolyard memory: a friend whispers the warning. In his thought bubble he sneezes and both eyeballs fly out on springs (pop). He screams, and a big red JHOOTH stamp lands on the bubble.'
+  sfx: [pop]
+- n: 2
+  start: 5
+  end: 9
+  line: kyunki har aankh ko chhe maanspeshiyan kas kar pakde rakhti hain.
+  on_screen: 'Side view of an eye in its socket: six strap-like muscles hold it like a harness. A cartoon rope tugs at the eye and cannot move it.'
+- n: 3
+  start: 9
+  end: 12
+  line: To phir aankh band kyun hoti hai? Kyunki chheenk ek reflex hai,
+  on_screen: 'A feather tickles his nose, the sneeze builds and his eyelids start to drop. Kyun sting: KYUN?'
+  sting: KYUN?
+- n: 4
+  start: 12
+  end: 17
+  line: 'jismein dimaag ek hi hukm mein sab karwata hai: seena kaso, hawa phenko, aur aankhein band!'
+  on_screen: 'An orange signal leaves his brain and splits three ways at once: the chest squeezes, air blasts out, the eyelids slam shut. ACHOO blows a 5min tissue box across the room. (boom)'
+  sfx: [boom]
+- n: 5
+  start: 17
+  end: 20
+  line: Aisa kyun hai, yeh vaigyanik bhi pakka nahi jaante.
+  on_screen: Scientists watch a slow-motion replay of the sneeze and shrug.
+- n: 6
+  start: 20
+  end: 24
+  line: Koshish karo to khuli aankh se bhi chheenk sakte ho, bas aasan nahi.
+  on_screen: He holds his eyes wide open, sneezes and stays intact. He checks both eyes with his fingers, relieved.
+- n: 7
+  start: 24
+  end: 26
+  line: 'Challenge: agli chheenk mein try karke batao!'
+  on_screen: 'End card: he waits for a sneeze with his eyes held wide and his nose twitching. Kyun flips to an exclamation mark.'
+  end_card: true

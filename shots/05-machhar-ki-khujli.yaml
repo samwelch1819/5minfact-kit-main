@@ -1,0 +1,60 @@
+# 5minfact shot file: Short 5, Machhar ki khujli.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 5
+name: Machhar ki khujli
+title: Machhar ke kaatne par khujli kyun hoti hai?
+lane: B
+status: draft
+estimate:
+  seconds: 33
+  words: 107
+look:
+  subject: he is the sleeper who gets bitten.
+  colour_code: the mosquito's saliva is bright orange. The body's histamine is purple, so the viewer can tell the two apart.
+  marks: his blanket and the mosquito-coil box.
+comment_trigger: tag the friend mosquitoes love most, which pulls a second person into the comments. The script gives no reason why some people get bitten more, because the sources here give none.
+shots:
+- n: 1
+  start: 0
+  end: 6
+  line: Machhar kaat kar ud gaya aur aap khujate reh gaye. Par khujli machhar nahi, aapka apna shareer karta hai!
+  on_screen: Night. He sleeps under a 5min blanket. A mosquito bites and zips away laughing; he wakes and scratches his arm in a frenzy, dust flying. An arrow swings from the mosquito to his own body.
+- n: 2
+  start: 6
+  end: 10
+  line: Sabse pehle, kaat-ti sirf maada machhar hai, kyunki nar khoon peeta hi nahi.
+  on_screen: 'Two mosquitoes side by side: the female with a napkin and a fork, the male sipping flower nectar and waving the blood away.'
+- n: 3
+  start: 10
+  end: 16
+  line: Woh apni sui jaisi soond chamdi mein utaarti hai, aur khoon peete hue apni laar andar chhod deti hai,
+  on_screen: 'Skin cross-section: her needle slides in and finds a vessel. As she drinks, orange saliva drips in. (slurp)'
+  sfx: [slurp]
+- n: 4
+  start: 16
+  end: 18
+  line: jiske protein khoon ko jamne nahi dete.
+  on_screen: Inside the vessel, blood cells try to clump and orange proteins shove them apart.
+- n: 5
+  start: 18
+  end: 22
+  line: Aapka immune system is laar ko dushman samajh kar histamine chhod deta hai,
+  on_screen: Immune-cell guards spot the orange saliva, hit a siren and fire purple histamine. (alarm)
+  sfx: [alarm]
+- n: 6
+  start: 22
+  end: 26
+  line: histamine se wahan sujan aati hai, sujan nason ko chhedti hai, aur khujli shuru!
+  on_screen: The purple cloud swells the skin into a red bump that pokes a nerve. A signal races up his arm, and he jolts and scratches.
+- n: 7
+  start: 26
+  end: 29
+  line: Upar se jitna khujaoge, sujan utni hi badhegi.
+  on_screen: The more he scratches, the bigger the bump balloons, until it is the size of his head. He bawls. (boing)
+  sfx: [boing]
+- n: 8
+  start: 29
+  end: 33
+  line: 'Ab batao: aapke group mein machhar sabse zyada kise kaat-te hain? Use tag karo.'
+  on_screen: 'End card: four friends on a sofa, and every mosquito in the room mobs only him. Kyun flips to an exclamation mark.'
+  end_card: true

@@ -1,0 +1,62 @@
+# 5minfact shot file: Short 21, Train ke rang.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 21
+name: Train ke rang
+title: Train ke dibbe neele, laal aur hare kyun hote hain?
+lane: C
+status: draft
+estimate:
+  seconds: 39
+  words: 125
+look:
+  subject: he is the passenger running for his train.
+  colour_code: the coaches carry the colours, so keep platforms and backgrounds muted. No orange accent in this Short.
+  marks: the 5MIN JUNCTION board and the tag on his suitcase.
+  notes:
+  - 'Keep it gentle: the collision in shots 1 and 4 is a bump between toy trains, never a real crash.'
+comment_trigger: opens on a safety comparison people will argue about and ends by asking which colour their first train ride was. The colour rule is loose, so line 1 says aksar and line 6 admits the exceptions.
+shots:
+- n: 1
+  start: 0
+  end: 7
+  line: Train mein chadhne se pehle dibbe ka rang dekh lena, kyunki takkar mein kaun zyada surakshit hai, yeh aksar rang hi bata deta hai!
+  on_screen: 5MIN JUNCTION platform. He runs for a train with his suitcase, stops dead and stares at the colour of the coach, then at the next train's. Two toy coaches bump in his thought bubble and his eyes pop.
+- n: 2
+  start: 7
+  end: 12
+  line: Neela dibba purana ICF design hai, Chennai ki Integral Coach Factory ka, 110 ki raftaar tak.
+  on_screen: A blue coach rolls in. A factory gate marked ICF CHENNAI stamps it and a speedometer needle stops at 110. (stamp)
+  sfx: [stamp]
+- n: 3
+  start: 12
+  end: 18
+  line: 'Laal dibba naya LHB design hai, Germany se aaya: stainless steel ka, 160 ki raftaar ke liye.'
+  on_screen: A red coach rolls in, steel gleaming under the paint. A tag reads GERMAN DESIGN and the needle swings up to 160. (whoosh)
+  sfx: [whoosh]
+- n: 4
+  start: 18
+  end: 22
+  line: Takkar mein LHB dibbe ek doosre par chadhte nahi, isiliye zyada surakshit maane jate hain.
+  on_screen: 'A slow-motion bump test with toy trains: the blue coaches climb onto each other, the red coaches stay in line with their couplers locked. He winces, then nods.'
+- n: 5
+  start: 22
+  end: 26
+  line: Aur hara? Woh Garib Rath hai, kam kiraye wali AC train.
+  on_screen: 'A green coach rolls in wearing an AC snowflake and a small price tag. Label: GARIB RATH.'
+  label: GARIB RATH
+- n: 6
+  start: 26
+  end: 29
+  line: Par yeh pakka niyam nahi, kai trainon ke apne rang hain.
+  on_screen: A parade of differently painted coaches rushes past. He tries to keep up and his head spins.
+- n: 7
+  start: 29
+  end: 34
+  line: Aur 2018 mein naye ICF dibbe banna band ho gaye, yaani neela rang itihaas ban raha hai!
+  on_screen: A 2018 calendar, and the shutter comes down on the ICF production line. The blue coach fades into a framed photo on a wall, and he salutes it.
+- n: 8
+  start: 34
+  end: 39
+  line: Aapka pehla train safar kis rang ke dibbe mein tha? Neela, laal ya hara?
+  on_screen: 'End card: his childhood self at a train window while the coach around him flickers blue, red and green. Kyun flips to an exclamation mark.'
+  end_card: true

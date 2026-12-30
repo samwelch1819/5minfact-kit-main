@@ -1,0 +1,74 @@
+# 5minfact shot file: Short 1, Lift.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 1
+name: Lift
+title: Lift ki rassi toot jaye to kya hota hai?
+lane: A
+status: draft
+estimate:
+  seconds: 41
+  words: 131
+look:
+  subject: he is the man in the lift. Full terror when the rope snaps in shot 1 and in the free fall of shot 4, flat on his face when the brake bites in shot 8.
+  colour_code: every moving safety part is bright orange, so the viewer can follow the mechanism from the governor down to the rail.
+  marks: the cabin is a 5MIN LIFTS lift, with the logo on the control panel and the door plate. The 1854 hall carries none.
+comment_trigger: line 1 picks a fight with film logic, and the last line is a yes-or-no dare about stepping into Otis's lift.
+shots:
+- n: 1
+  start: 0
+  end: 6
+  line: Socho, aap lift mein ho aur rassi toot jati hai! Filmon mein aap neeche girte, par asal mein nahi,
+  on_screen: 'Inside the 5MIN LIFTS cabin he hums along to the lift music. The rope snaps overhead (crack), the floor drops and he hits full terror: eyes out, jaw down, hair up. A film-style plunge flashes by and a big red cross stamps over it. Caption: RASSI TOOT GAYI!'
+  caption: RASSI TOOT GAYI!
+  sfx: [crack]
+- n: 2
+  start: 6
+  end: 9
+  line: kyunki lift chaar se aath steel ropes par latki hoti hai,
+  on_screen: 'Cut-away shaft: the cabin hangs from six steel ropes. He leans out of the roof hatch and counts them on his fingers.'
+- n: 3
+  start: 9
+  end: 13
+  line: aur har rope akeli poori lift ka wazan utha sakti hai.
+  on_screen: Five ropes go slack and one holds the whole cabin, glowing orange. He jumps up and down inside to test it, smug.
+- n: 4
+  start: 13
+  end: 16
+  line: Phir bhi maan lo, saari ropes ek saath toot gayin.
+  on_screen: Giant scissors snip all six ropes at once. The cabin drops and he floats off the floor, limbs splayed, screaming. (whoosh)
+  sfx: [whoosh]
+- n: 5
+  start: 16
+  end: 20
+  line: 'Lift tez girte hi upar baitha governor jaagta hai: iske weight bahar khulte hain…'
+  on_screen: 'Top of the shaft: the governor wheel spins faster and faster until its two orange weights fling outward. (rising whirr)'
+  sfx: [rising whirr]
+- n: 6
+  start: 20
+  end: 23
+  line: …aur yeh ek alag rassi ko jakad leta hai.
+  on_screen: The weights trip an orange jaw that clamps the thin governor rope. The rope jerks tight. (clank)
+  sfx: [clank]
+- n: 7
+  start: 23
+  end: 28
+  line: Wahi rassi neeche lage brake kheenchti hai, jo steel ki patri ko daboch lete hain,
+  on_screen: 'Under the cabin: the tight rope yanks a lever, and orange wedges bite into both steel rails. Sparks fly. (screech)'
+  sfx: [screech]
+- n: 8
+  start: 28
+  end: 30
+  line: aur lift kuch hi feet mein ruk jati hai.
+  on_screen: The cabin shudders to a stop. Inside he lands flat on his face, then raises one shaky thumb. (thock)
+  sfx: [thock]
+- n: 9
+  start: 30
+  end: 38
+  line: Yeh brake itna pakka hai ki 1854 mein ise banane wale Elisha Otis ne bheed ke saamne apni hi lift ki rassi katwa di thi.
+  on_screen: Sepia exhibition hall, 1854. A small top-hatted Otis stands on an open platform high above a crowd. An assistant's axe cuts the rope; the platform drops a hand's width and locks. Every jaw in the crowd drops.
+- n: 10
+  start: 38
+  end: 41
+  line: 'To batao: aap us lift mein kadam rakhte?'
+  on_screen: 'End card: he stands at Otis''s open platform with one foot hovering over it, sweating. The question in big letters. Kyun flips to an exclamation mark.'
+  end_card: true

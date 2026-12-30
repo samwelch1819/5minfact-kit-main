@@ -1,0 +1,66 @@
+# 5minfact shot file: Short 13, Train ki patri.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 13
+name: Train ki patri
+title: Train patri kaise badalti hai?
+lane: A
+status: draft
+estimate:
+  seconds: 40
+  words: 130
+look:
+  subject: he is the loco pilot with no steering wheel.
+  colour_code: the two moving blades, their rod and their lock are bright orange. Fixed rails stay steel grey.
+  marks: the 5MIN EXPRESS engine and the station panel.
+comment_trigger: the last line asks what the driver does then, and rail fans will rush to answer. Line 8 is still my summary, so check it before recording.
+shots:
+- n: 1
+  start: 0
+  end: 7
+  line: Aap sochte ho driver steering ghuma kar patri badalta hai? Train mein steering hota hi nahi! To train mudti kaise hai?
+  on_screen: 'He is the loco pilot of the 5MIN EXPRESS and reaches for a steering wheel that is not there: his hands grab air. He searches the cab in a panic while a junction rushes closer. Kyun sting: KAISE?'
+  sting: KAISE?
+- n: 2
+  start: 7
+  end: 9
+  line: Jawab train mein nahi, patri mein chhupa hai.
+  on_screen: The camera drops out of the cab, under the engine, down to the rails. A big arrow points at the track.
+- n: 3
+  start: 9
+  end: 15
+  line: 'Jahan do raaste alag hote hain, wahan patri ke beech do nukeeli patriyan hoti hain: points, ya kaanta.'
+  on_screen: 'Top view of a junction: between the grey rails lie two tapered orange blades. Label: POINTS, KAANTA.'
+  label: POINTS, KAANTA
+- n: 4
+  start: 15
+  end: 18
+  line: Yeh dono ek saath, bas kuch inch, dayen ya bayen khisakti hain.
+  on_screen: Both orange blades slide together a few inches, one way and then the other, joined by an orange rod. (clack, clack)
+  sfx: [clack, clack]
+- n: 5
+  start: 18
+  end: 21
+  line: Ek taraf chipkin, to pahiya seedha nikal jata hai.
+  on_screen: 'Blades pressed to one side: a wheel rolls straight through. A green arrow points ahead.'
+- n: 6
+  start: 21
+  end: 27
+  line: Doosri taraf chipkin, to pahiye ka andar wala kinara inhi ke sahare mudta hai, aur poori train nayi patri par!
+  on_screen: 'Blades pressed to the other side: the inner rim of the wheel rides along the blade and the whole train swings onto the branch line. He sways in the cab, gobsmacked.'
+- n: 7
+  start: 27
+  end: 34
+  line: Inhe patri ke paas laga motor khiskata hai, point machine, jo door se chalta hai aur points ko lock bhi karta hai.
+  on_screen: Beside the track a box motor pushes the orange rod and an orange lock drops in. A wire runs off to a far-away station panel. (clunk)
+  sfx: [clunk]
+- n: 8
+  start: 34
+  end: 37
+  line: Yaani train ka raasta driver nahi, station tay karta hai.
+  on_screen: 'Station control room: the stationmaster sets the route with one button. In the cab he looks at his own empty hands.'
+- n: 9
+  start: 37
+  end: 40
+  line: To phir driver karta kya hai? Aapka jawab comment mein!
+  on_screen: 'End card: he sits in the driver''s seat and shrugs at the camera, palms up. Kyun flips to an exclamation mark.'
+  end_card: true

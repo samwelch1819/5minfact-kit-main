@@ -1,0 +1,57 @@
+# 5minfact shot file: Short 26, Neend ka jhatka.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 26
+name: Neend ka jhatka
+title: Sote-sote achanak jhatka kyun lagta hai?
+lane: B
+status: draft
+estimate:
+  seconds: 31
+  words: 99
+look:
+  subject: he is the sleeper who falls in his dream.
+  colour_code: the brain's signal is bright orange. Relaxed muscle is soft pink and the sleeping brain is dim blue.
+  marks: his blanket and the alarm clock.
+comment_trigger: 'asks where viewers fall from in that half-dream: stairs, a roof or a cycle. Nearly everyone has an answer.'
+shots:
+- n: 1
+  start: 0
+  end: 5
+  line: Neend bas lagne hi wali hai, aur DHADAAM! Aisa jhatka jaise aap chhat se gir gaye.
+  on_screen: 'He drifts off under a 5min blanket, eyelids closing. Smash cut: he falls off a rooftop in a dream, then jolts in bed so hard that the blanket hits the ceiling. Full terror. (boom) Caption: DHADAAM!'
+  caption: DHADAAM!
+  sfx: [boom]
+- n: 2
+  start: 5
+  end: 9
+  line: Ise hypnic jerk kehte hain, aur yeh kareeb sattar pratishat logon ko hota hai!
+  on_screen: 'Ten sleepers in a row, and seven of them jolt together. Label: HYPNIC JERK, about 70%.'
+  label: HYPNIC JERK, about 70%
+- n: 3
+  start: 9
+  end: 13
+  line: Sote waqt maanspeshiyan dheeli padti hain, par dimaag poora soya nahi hota.
+  on_screen: 'X-ray of him in bed: soft-pink muscles go limp like noodles while the dim-blue brain keeps one eye open.'
+- n: 4
+  start: 13
+  end: 18
+  line: 'Ek vichar yeh hai ki dimaag is dheelepan ko girna samajh kar signal bhejta hai: sambhlo!'
+  on_screen: A tiny lookout in the half-awake brain mistakes the limp body for a fall and hits a panic button. An orange signal fires down the spine. A tag reads EK VICHAR. (alarm)
+  sfx: [alarm]
+- n: 5
+  start: 18
+  end: 23
+  line: Haath-pair jhatke se sikudte hain aur aankh khul jati hai, aadhe second se bhi kam mein!
+  on_screen: His arms and legs snap inward and his eyes spring open. A stopwatch stops under 0.5 s. (twang)
+  sfx: [twang]
+- n: 6
+  start: 23
+  end: 27
+  line: Yeh koi nuksaan nahi karta, par pakki wajah vaigyanik aaj bhi nahi jaante.
+  on_screen: A doctor gives a thumbs-up for harmless. Behind him three scientists scratch their heads at a blackboard full of question marks.
+- n: 7
+  start: 27
+  end: 31
+  line: Aapko kahan se girne ka jhatka lagta hai? Seedhi, chhat, ya cycle?
+  on_screen: 'End card: three dream bubbles above his bed: a missed stair, a rooftop edge, a wobbling bicycle. Kyun flips to an exclamation mark.'
+  end_card: true

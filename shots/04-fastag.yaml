@@ -1,0 +1,67 @@
+# 5minfact shot file: Short 4, FASTag.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 4
+name: FASTag
+title: FASTag bina gaadi roke toll kaise kaat leta hai?
+lane: A
+status: draft
+estimate:
+  seconds: 39
+  words: 127
+look:
+  subject: he is the driver who never touches the brake.
+  colour_code: the radio waves and the travelling request are bright orange.
+  marks: his car is a 5MIN MOTORS model and the toll plaza carries the logo.
+  notes:
+  - 'Labels: the three stops read toll ka bank, NPCI and aapka bank. No real bank or toll operator is shown.'
+comment_trigger: the last line asks for the viewer's own FASTag trouble at a toll. No bank or toll operator is named, only NPCI, which runs the system, and the script still never ties the barrier to the debit.
+shots:
+- n: 1
+  start: 0
+  end: 5
+  line: Aap toll se guzre, gaadi ruki tak nahi, aur paise kat gaye. Yeh hua kaise?
+  on_screen: 'He cruises his 5MIN MOTORS car through a toll plaza without slowing. Coins fly out of his pocket on their own and he double-takes, gobsmacked. Kyun sting: KAISE?'
+  sting: KAISE?
+- n: 2
+  start: 5
+  end: 9
+  line: Aapke sheeshe par laga FASTag ek chhota radio tag hai, jismein battery tak nahi hoti.
+  on_screen: 'Zoom to the windscreen sticker: it peels up to show a tiny chip and a coiled antenna. An empty battery slot gets a cross.'
+- n: 3
+  start: 9
+  end: 13
+  line: Lane mein ghuste hi upar laga reader radio waves phenkta hai,
+  on_screen: The overhead reader fires orange radio rings down onto the car as it enters the lane. (pulse)
+  sfx: [pulse]
+- n: 4
+  start: 13
+  end: 17
+  line: aur unhi waves ki taqat se tag jaag kar apna ID wapas bhej deta hai.
+  on_screen: The rings hit the sticker. It lights up, yawns awake and shoots its ID back up as an orange dart.
+- n: 5
+  start: 17
+  end: 23
+  line: 'Toll ka system yeh ID apne bank ko bhejta hai, aur bank NPCI se poochta hai: tag kiska hai?'
+  on_screen: The ID travels as an orange envelope from the toll booth to a bank building, then up to a control tower marked NPCI, which opens a giant register.
+- n: 6
+  start: 23
+  end: 27
+  line: 'Jawab aata hai: gaadi ka number, class, aur tag chalu hai ya nahi.'
+  on_screen: 'A card pops out of the register with three ticks: number plate, vehicle class, tag active. (ding, ding, ding)'
+  sfx: [ding, ding, ding]
+- n: 7
+  start: 27
+  end: 32
+  line: Phir rakam tay hoti hai, aur maang aapke FASTag wale bank tak pahunchti hai,
+  on_screen: 'The toll computer stamps the amount on the envelope and it flies on to a second bank building: his bank.'
+- n: 8
+  start: 32
+  end: 36
+  line: jo paise kaat kar aapko SMS bhej deta hai. Aur aapne brake tak nahi lagaya!
+  on_screen: The phone on his dashboard buzzes with the debit SMS. He is still at full speed, foot nowhere near the brake, and his eyes pop.
+- n: 9
+  start: 36
+  end: 39
+  line: 'Sach batao: FASTag ne kabhi aapko toll par phansaya hai?'
+  on_screen: 'End card: the boom barrier stays down on his bonnet, a queue honks behind him and he sweats. Kyun flips to an exclamation mark.'
+  end_card: true

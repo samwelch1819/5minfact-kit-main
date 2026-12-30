@@ -1,0 +1,61 @@
+# 5minfact shot file: Short 3, Train ka X.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 3
+name: Train ka X
+title: Train ke aakhri dibbe par X kyun bana hota hai?
+lane: C
+status: draft
+estimate:
+  seconds: 35
+  words: 112
+look:
+  subject: first he is the passenger waving the train off, then the stationmaster who checks every tail.
+  colour_code: the X is yellow, as on real coaches, with a bright orange glow at its edges in every shot.
+  marks: 5MIN EXPRESS on the coaches and the badge on his stationmaster's cap.
+comment_trigger: viewers get a small job, to spot the X from the platform next time and report back, which brings return comments. Lines 1 and 6 stay general because that claim is loosely sourced.
+shots:
+- n: 1
+  start: 0
+  end: 6
+  line: Train ke aakhri dibbe ka yeh X sajawat nahi hai. Yeh na dikhe, to khatre ki ghanti baj jati hai!
+  on_screen: The 5MIN EXPRESS pulls out of a station. On the last coach a big yellow X glows orange. He waves it off, the X blinks out, an alarm bell rattles and he freezes mid-wave with his eyes popped.
+- n: 2
+  start: 6
+  end: 10
+  line: Kyunki socho, chalti train ke aakhri dibbe khulkar patri par hi reh jayein…
+  on_screen: A coupling snaps and the last two coaches roll to a stop on the open line while the train runs on. He looks out of a window of a stranded coach. (clank)
+  sfx: [clank]
+- n: 3
+  start: 10
+  end: 13
+  line: …aur peeche se doosri train aa rahi ho!
+  on_screen: 'Behind the stranded coaches a headlight grows on the same track. He sees it: full terror, hair up. (horn)'
+  sfx: [horn]
+- n: 4
+  start: 13
+  end: 16
+  line: Isiliye station ka staff har train ka aakhri dibba dekhta hai.
+  on_screen: Now he is the stationmaster, binoculars up, staring hard at the tail of every passing train.
+- n: 5
+  start: 16
+  end: 19
+  line: X dikh gaya, to poori train salaamat nikal gayi.
+  on_screen: The X slides across his binoculars. A big green tick; he salutes and relaxes. (ding)
+  sfx: [ding]
+- n: 6
+  start: 19
+  end: 25
+  line: Lekin X nahi dikha, to maan liya jata hai ki dibbe peeche chhoot gaye, aur turant emergency karwai shuru.
+  on_screen: A train passes with no X on its tail. His eyes pop, he grabs the red phone and throws the signal to red. (alarm)
+  sfx: [alarm]
+- n: 7
+  start: 25
+  end: 31
+  line: Din mein iske saath LV yaani Last Vehicle ka board hota hai, aur raat mein ek jalti-bujhti laal batti.
+  on_screen: 'Split screen. Day: an LV board hangs beside the X. Night: a red tail lamp blinks in the dark.'
+- n: 8
+  start: 31
+  end: 35
+  line: 'Agli baar aakhri dibba zaroor dekhna: X mila ya nahi, comment mein batana!'
+  on_screen: 'End card: he points at the X on a departing train. The question in big letters. Kyun flips to an exclamation mark.'
+  end_card: true

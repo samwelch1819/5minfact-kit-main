@@ -1,0 +1,61 @@
+# 5minfact shot file: Short 15, Patri ke patthar.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 15
+name: Patri ke patthar
+title: Patri ke beech itne patthar kyun bichhe hote hain?
+lane: C
+status: draft
+estimate:
+  seconds: 35
+  words: 112
+look:
+  subject: he is the passenger looking down at the track from the platform.
+  colour_code: the load passing through the stones, and the edges where stones lock together, are bright orange. Water is blue.
+  marks: the 5MIN JUNCTION station board.
+  notes:
+  - 'Safety: he never steps onto the track or touches the stones. The track without stones is shown as his imagination.'
+comment_trigger: asks what viewers believed the stones were for before today. People enjoy admitting a wrong guess.
+shots:
+- n: 1
+  start: 0
+  end: 6
+  line: Rail ki patri par itne patthar kisi ne yunhi nahi phenke. Inke bina patri tik hi nahi sakti!
+  on_screen: 5MIN JUNCTION platform. He looks down at the stones and scoffs. In his thought bubble the stones vanish and the track wobbles like jelly under a train. He gulps, eyes popped.
+- n: 2
+  start: 6
+  end: 9
+  line: Inka naam ballast hai, aur yeh ek saath chaar kaam karte hain.
+  on_screen: 'Cross-section of the track: rails, sleepers and a deep bed of stones. Label: BALLAST. A counter shows 4.'
+  label: BALLAST
+- n: 3
+  start: 9
+  end: 13
+  line: Pehla, yeh sleeper ko jakde rakhte hain, taaki patri hile nahi.
+  on_screen: Counter 1. Stones pack around a sleeper like fists gripping it. A train thunders over and the sleeper does not budge. (rumble)
+  sfx: [rumble]
+- n: 4
+  start: 13
+  end: 16
+  line: Doosra, bhaari train ka bojh zameen par phaila dete hain.
+  on_screen: Counter 2. Orange load arrows from a wheel fan out through the stones and spread wide into the ground.
+- n: 5
+  start: 16
+  end: 20
+  line: Teesra, baarish ka paani inke beech se nikal jata hai, aur keechad nahi banta.
+  on_screen: Counter 3. Rain pours, and blue water runs straight down between the stones and away. No mud.
+- n: 6
+  start: 20
+  end: 23
+  line: Aur chautha, yeh ghaas aur paudhe ugne nahi dete.
+  on_screen: Counter 4. A seedling tries to sprout between the stones, finds no soil and gives up with a sigh.
+- n: 7
+  start: 23
+  end: 30
+  line: Aur dhyan se dekho, yeh gol nahi, nukeele hain, kyunki gol patthar phisal jate, jabki nukeele aapas mein phans kar lock ho jate hain.
+  on_screen: 'Two test piles in a workshop. Round pebbles: he steps on them and slides flat on his back. Sharp stones: their orange edges lock together and he stands firm with his arms folded.'
+- n: 8
+  start: 30
+  end: 35
+  line: 'Sach batao: aaj se pehle aapko kya lagta tha, yeh patthar wahan kyun hain?'
+  on_screen: 'End card: he scratches his head on the platform under three thought bubbles of wrong guesses. Kyun flips to an exclamation mark.'
+  end_card: true

@@ -1,0 +1,66 @@
+# 5minfact shot file: Short 30, Police vs Army.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 30
+name: Police vs Army
+title: Police aur Army ki power mein asli fark kya hai?
+lane: C
+status: draft
+estimate:
+  seconds: 40
+  words: 130
+look:
+  subject: he is the citizen standing between the two.
+  colour_code: the written order that calls the Army in is a bright orange folder, and it reappears at the handover in shot 8.
+  marks: only on his own bag. Uniforms, government buildings and vehicles carry none.
+  notes:
+  - 'Uniforms stay generic: khaki for police and olive green for the Army, with no flags, badges, shoulder titles, unit names or lettering. Nothing violent or graphic: shot 5 shows a flood, not a riot.'
+comment_trigger: the topic is the trigger, viewers pick police or army. The script states what the law provides and takes no side, and it still needs a legal read before you record.
+shots:
+- n: 1
+  start: 0
+  end: 3
+  line: Police zyada powerful hai ya Army? Jawab shayad aapko chaunka dega!
+  on_screen: 'He stands between a police officer and a soldier, both friendly and at ease, and looks from one to the other like a tennis match. Kyun sting: KAUN?'
+  sting: KAUN?
+- n: 2
+  start: 3
+  end: 10
+  line: Aam din mein ek fauji ke paas aapko giraftaar karne ki koi khaas power nahi, jabki police wale ke paas hai,
+  on_screen: An ordinary street. The soldier walks past him with a nod and empty hands. The police officer holds up handcuffs and a notebook, and he gulps and straightens his shirt.
+- n: 3
+  start: 10
+  end: 14
+  line: 'kyunki police aur kanoon-vyavastha rajya sarkar ki zimmedari hai: FIR, jaanch, giraftaari.'
+  on_screen: 'A state assembly building, and under it a police station desk with three trays: FIR, JAANCH, GIRAFTAARI. (stamp, stamp, stamp)'
+  sfx: [stamp, stamp, stamp]
+- n: 4
+  start: 14
+  end: 18
+  line: Army ka kaam desh ki raksha hai, aur woh Kendra ke adheen hai.
+  on_screen: A mountain border post where the soldier stands guard. Behind him a line runs back to a Union government building.
+- n: 5
+  start: 18
+  end: 24
+  line: Lekin haalaat bas se baahar ho jayein, jaise bade dange ya aapda, to rajya sarkar Army ko bula sakti hai.
+  on_screen: A flooded town. A state official signs an orange folder and hands it across, and army trucks roll in with boats. He waves from a rooftop.
+- n: 6
+  start: 24
+  end: 27
+  line: 'Ise aid to civil power kehte hain: madad, kabza nahi.'
+  on_screen: 'The orange folder opens: AID TO CIVIL POWER. Soldiers carry people to safety while the police direct them. A handshake.'
+- n: 7
+  start: 27
+  end: 32
+  line: Ashant ghoshit ilaakon mein AFSPA Army ko bina warrant giraftaari aur talaashi ki power deta hai,
+  on_screen: A roadside sign reads NOTIFIED DISTURBED AREA. A law book marked AFSPA opens beside the soldier, and icons for search and arrest light up.
+- n: 8
+  start: 32
+  end: 36
+  line: par wahan bhi, jise Army pakadti hai, use police ko saunpna hota hai.
+  on_screen: The soldier walks a detained man to the police station door and hands him over to the officer, along with the orange folder.
+- n: 9
+  start: 36
+  end: 40
+  line: 'To asli power kiske paas: jo roz kanoon sambhale, ya jo bulane par aaye?'
+  on_screen: 'End card: a balance scale with a police cap in one pan and an army cap in the other, and him squinting at it. Kyun flips to an exclamation mark.'
+  end_card: true

@@ -1,0 +1,60 @@
+# 5minfact shot file: Short 17, Ungliyan chatkana.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 17
+name: Ungliyan chatkana
+title: Ungliyan chatkane par awaaz kahan se aati hai?
+lane: B
+status: draft
+estimate:
+  seconds: 38
+  words: 122
+look:
+  subject: he is the son caught cracking his knuckles.
+  colour_code: the dissolved gas and the cavity it forms are bright orange. Joint fluid is pale yellow.
+  marks: the mug on the table.
+comment_trigger: it sets mothers against one doctor's experiment and asks who was right, then gives a reason to send the video to mum. Line 7 is an anecdote, so the script leaves the verdict to the viewer.
+shots:
+- n: 1
+  start: 0
+  end: 5
+  line: 'Bachpan mein mummy darati thi: ungliyan mat chatkao, gathiya ho jayega! To kya mummy sahi thi?'
+  on_screen: 'Living room. He cracks his knuckles (crack) and his mother looms up behind him like a storm cloud. He shrinks in terror, and a thought bubble shows his hands as gnarled claws. Kyun sting: SACH?'
+  sting: SACH?
+  sfx: [crack]
+- n: 2
+  start: 5
+  end: 8
+  line: 'Pehle awaaz: yeh haddiyon ke takrane ki nahi hai.'
+  on_screen: 'X-ray of a finger joint: two bone ends that never touch. A cross stamps over a cartoon of bones banging together.'
+- n: 3
+  start: 8
+  end: 12
+  line: Aapke jod ke beech ek chikna taral hota hai, jismein gas ghuli hoti hai.
+  on_screen: The gap between the bones fills with pale-yellow fluid, and tiny orange gas dots drift in it.
+- n: 4
+  start: 12
+  end: 17
+  line: Ungli kheenchte hi haddiyan achanak door hoti hain, jagah badhti hai, par taral kam pad jata hai,
+  on_screen: 'He pulls the finger: the bones jump apart, the space widens and the yellow fluid stretches thin.'
+- n: 5
+  start: 17
+  end: 22
+  line: aur wahan pal bhar mein gas ka ek khokhla bulbula ban jata hai. Kat!
+  on_screen: An orange hollow bubble snaps into being in the gap. KAT! fills the screen and the picture shakes. (crack)
+  sfx: [crack]
+- n: 6
+  start: 22
+  end: 28
+  line: '2015 mein Canada ke vaigyanikon ne MRI ke andar ungli chatka kar dekha: awaaz bulbula BANTE waqt aati hai.'
+  on_screen: 'A lab in Canada: a hand inside an MRI tube, one finger pulled by a cable. On the monitor the orange bubble appears at the exact moment of the sound. The scientists cheer.'
+- n: 7
+  start: 28
+  end: 33
+  line: Aur gathiya? Ek doctor ne dashakon tak sirf ek haath ki ungliyan chatkayin, aur use gathiya nahi hua!
+  on_screen: 'A doctor cracks only one hand while calendar pages fly past for decades. He ends up old, holding up both hands: equally fine.'
+- n: 8
+  start: 33
+  end: 38
+  line: To mummy sahi thi ya galat? Comment mein batao, aur yeh video unhe bhej do.
+  on_screen: 'End card: he holds his phone out to his mother, who folds her arms. Kyun flips to an exclamation mark.'
+  end_card: true

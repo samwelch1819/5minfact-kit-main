@@ -1,0 +1,64 @@
+# 5minfact shot file: Short 18, Note ki bhashayen.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 18
+name: Note ki bhashayen
+title: Note par kitni bhashayen likhi hoti hain?
+lane: C
+status: draft
+estimate:
+  seconds: 34
+  words: 109
+look:
+  subject: he is the tea drinker who counts wrong.
+  colour_code: each line of the panel lights up bright orange as it is counted.
+  marks: the 5MIN CHAI stall and his cup.
+  notes:
+  - 'The note: shots 3 to 5 and 8 can be your own phone footage of a real note, held at an angle in a hand and never as a flat full-frame scan. A drawn note stays a plain pastel rectangle with no portrait, numerals or emblem.'
+comment_trigger: viewers pull out a note and check whether their own language is on it, and those who don't find it will say so. The script reports what RBI says and takes no side.
+shots:
+- n: 1
+  start: 0
+  end: 5
+  line: 'Abhi jeb se ek note nikalo aur batao: is par kitni bhashayen likhi hain? Do? Paanch? Galat!'
+  on_screen: '5MIN CHAI stall. He pulls a note from his pocket and counts on his fingers: two, then five. A buzzer sounds and a red cross lands on his forehead. (buzz)'
+  sfx: [buzz]
+- n: 2
+  start: 5
+  end: 7
+  line: Sahi jawab hai satrah.
+  on_screen: 17 slams onto the screen. His eyes pop and the tea sprays out of his mouth. (boom)
+  sfx: [boom]
+- n: 3
+  start: 7
+  end: 9
+  line: Saamne ki taraf do hain, Hindi aur English.
+  on_screen: 'Front of the note: the Hindi line and the English line light up in turn. Counter: 2.'
+- n: 4
+  start: 9
+  end: 13
+  line: 'Ab note palto: peeche ek chhota dibba hai, jise language panel kehte hain.'
+  on_screen: 'He flips the note over. A small box on the back glows orange. Label: LANGUAGE PANEL.'
+  label: LANGUAGE PANEL
+- n: 5
+  start: 13
+  end: 19
+  line: Isi panel mein note ki keemat pandrah aur bhashaon mein likhi hai, Assamese se shuru hokar Urdu par khatam.
+  on_screen: 'Zoom into the box: fifteen lines light up orange one by one, top to bottom, while the counter races from 3 to 17. (clicks)'
+  sfx: [clicks]
+- n: 6
+  start: 19
+  end: 23
+  line: Par samvidhan ki soochi mein to baais bhashayen hain! To baaki kahan gayin?
+  on_screen: 'A scroll unrolls with 22 language names. The ones on the note tick green and the rest look around, puzzled. Kyun sting: BAAKI?'
+  sting: BAAKI?
+- n: 7
+  start: 23
+  end: 29
+  line: RBI ka kehna hai ki aur bhashayen jodne se panel bada hoga, aur security features ki jagah kam pad jayegi.
+  on_screen: The box tries to grow and squashes the watermark and the security thread, which push back. A building marked RBI holds up a stop sign.
+- n: 8
+  start: 29
+  end: 34
+  line: 'Ab note palat kar dekho: aapki bhasha us par hai ya nahi? Comment mein batao!'
+  on_screen: 'End card: he holds the back of the note up to the camera under a magnifying glass. Kyun flips to an exclamation mark.'
+  end_card: true

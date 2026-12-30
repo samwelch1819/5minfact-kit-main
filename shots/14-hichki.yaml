@@ -1,0 +1,54 @@
+# 5minfact shot file: Short 14, Hichki.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 14
+name: Hichki
+title: Hichki kyun aati hai?
+lane: B
+status: draft
+estimate:
+  seconds: 34
+  words: 109
+look:
+  subject: he is the one who gets hiccups at the family dinner.
+  colour_code: the diaphragm is bright orange. Air is pale blue.
+  marks: the 5MIN COLA bottle on the table.
+comment_trigger: line 1 knocks down the saying that someone is remembering you, and the ending asks for each family's own hiccup cure.
+shots:
+- n: 1
+  start: 0
+  end: 7
+  line: Hichki aate hi log kehte hain, koi yaad kar raha hai. Par yeh phephdon ke neeche baithi ek maanspeshi ka jhatka hai,
+  on_screen: Family dinner. He hiccups so hard that he leaves his chair (boing). His aunt winks, and a thought bubble shows someone missing him. A cross lands on the bubble, and an x-ray view shows an orange muscle twitching under his lungs.
+  sfx: [boing]
+- n: 2
+  start: 7
+  end: 10
+  line: jiska naam diaphragm hai, aur saans yahi chalata hai.
+  on_screen: 'X-ray torso: the orange dome pumps down and up, and pale-blue air flows in and out in time with it.'
+- n: 3
+  start: 10
+  end: 14
+  line: Kabhi-kabhi yeh achanak jhatke se sikud jata hai, aur hawa tezi se andar khinchti hai.
+  on_screen: The orange dome suddenly snaps downward and a gust of pale-blue air is yanked in through his mouth. His cheeks cave in.
+- n: 4
+  start: 14
+  end: 20
+  line: Usi pal gale ki vocal cords phat se band ho jati hain, hawa unse takrati hai, aur hic!
+  on_screen: 'Throat close-up: two vocal-cord doors slam shut and the blue air crashes into them. HIC! bursts out in big letters and his whole body jumps. (thock)'
+  sfx: [thock]
+- n: 5
+  start: 20
+  end: 24
+  line: Yeh aksar jaldi khane, zyada khane, cold drink ya teekhe se shuru hoti hai.
+  on_screen: 'Four quick cuts: he shovels food, his belly balloons, he chugs a 5MIN COLA, he bites a chilli. A hiccup after each one.'
+- n: 6
+  start: 24
+  end: 30
+  line: Doctor bhi maante hain ki rokne ka koi pakka tareeka nahi, par do din se zyada chale to dikha lena.
+  on_screen: A doctor shrugs with empty hands. Two calendar pages flip and a clinic sign lights up.
+- n: 7
+  start: 30
+  end: 34
+  line: Phir bhi har ghar ka apna nuskha hai. Aapka kya hai?
+  on_screen: 'End card: the family attacks him with cures all at once: a glass of water, a scare from behind, a spoon of sugar. Kyun flips to an exclamation mark.'
+  end_card: true

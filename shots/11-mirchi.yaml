@@ -1,0 +1,59 @@
+# 5minfact shot file: Short 11, Mirchi.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 11
+name: Mirchi
+title: Mirchi khane par muh kyun jalta hai?
+lane: B
+status: draft
+estimate:
+  seconds: 36
+  words: 116
+look:
+  subject: he is the diner who bites the chilli.
+  colour_code: capsaicin is a bright orange key-shaped molecule. The heat sensors are blue locks.
+  marks: the 5MIN DHABA board and the water jug.
+comment_trigger: line 1 tells most viewers they are doing it wrong by drinking water, and the ending asks for their hottest-food story.
+shots:
+- n: 1
+  start: 0
+  end: 5
+  line: Mirchi lagte hi aap paani ki taraf bhaagte ho. Bekaar! Paani yeh aag bujha hi nahi sakta,
+  on_screen: '5MIN DHABA. He bites a green chilli: his face goes red, flames shoot from his mouth and steam from his ears. He downs a whole jug of water and the flames only grow. Caption: PAANI BEKAAR!'
+  caption: PAANI BEKAAR!
+- n: 2
+  start: 5
+  end: 9
+  line: kyunki mirchi garm hoti hi nahi. Yeh aapke dimaag ke saath dhokha hai.
+  on_screen: A thermometer goes into the chilli and stays flat. The chilli, in a magician's hat, waves a hand in front of his blindfolded brain.
+- n: 3
+  start: 9
+  end: 12
+  line: Mirchi mein capsaicin naam ka chemical hota hai,
+  on_screen: 'Zoom inside the chilli: orange key-shaped molecules crowd around the seeds.'
+- n: 4
+  start: 12
+  end: 16
+  line: aur aapki jeebh par aise sensor hain jo asli garmi pehchante hain.
+  on_screen: 'The surface of his tongue: rows of blue locks. A real flame comes near and they ring like fire alarms.'
+- n: 5
+  start: 16
+  end: 21
+  line: 'Capsaicin inhi mein fit ho jata hai, aur sensor dimaag ko chillate hain: muh jal raha hai!'
+  on_screen: The orange keys slot into the blue locks. Every alarm goes off at once and a red signal races to his brain. (alarm)
+  sfx: [alarm]
+- n: 6
+  start: 21
+  end: 25
+  line: Dimaag paseena aur aansu chalu kar deta hai, jabki tapmaan zara bhi nahi badha.
+  on_screen: The brain's control room hits PASEENA and AANSU. He pours sweat and cries, while the thermometer in his mouth has not moved.
+- n: 7
+  start: 25
+  end: 32
+  line: Capsaicin paani mein ghulta nahi, par doodh ya dahi ka protein ise waise baha le jata hai jaise sabun chiknai ko.
+  on_screen: 'Water washes over the orange keys and they stay stuck. A glass of milk arrives: white protein blobs wrap the keys and carry them off, like soap lifting grease from a plate. He melts with relief.'
+- n: 8
+  start: 32
+  end: 36
+  line: 'Ab batao: zindagi ki sabse teekhi cheez kya khayi hai, aur phir kya hua?'
+  on_screen: 'End card: he lies flat on the dhaba floor hugging a bowl of dahi. Kyun flips to an exclamation mark.'
+  end_card: true

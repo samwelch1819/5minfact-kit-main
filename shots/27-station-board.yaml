@@ -1,0 +1,48 @@
+# 5minfact shot file: Short 27, Station board.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 27
+name: Station board
+title: Station ke board par samudra tal se oonchai kyun likhi hoti hai?
+lane: C
+status: draft
+estimate:
+  seconds: 30
+  words: 97
+look:
+  subject: he is the bored passenger under the station board.
+  colour_code: the sea-level line and the height strip on the board are bright orange.
+  marks: the board reads 5MIN JUNCTION, with a made-up height under the name.
+comment_trigger: a contest, post your station's height and see whose is highest, which also sends people to look at the board. This is still the least well sourced script, so read the fact notes first.
+shots:
+- n: 1
+  start: 0
+  end: 7
+  line: 'Station ke peele board par naam ke neeche ek cheez likhi hoti hai jise koi nahi padhta: samudra tal se oonchai!'
+  on_screen: He waits on a platform under the yellow 5MIN JUNCTION board, bored. He glances up and spots the small line under the name, which glows orange. He leans in until his nose touches the board, eyes popped.
+- n: 2
+  start: 7
+  end: 11
+  line: Yeh aapke liye nahi, Railway ke apne logon ke liye likhi gayi thi,
+  on_screen: 'He points at himself and gets a cross. A railway engineer in a helmet steps in and taps the board: a tick. (buzz, ding)'
+  sfx: [buzz, ding]
+- n: 3
+  start: 11
+  end: 17
+  line: kyunki patri bichhate waqt engineer ko har station ki oonchai chahiye thi, taaki patri baadh ke paani se upar rahe.
+  on_screen: 'Side view of the land: an orange sea-level line at the bottom and an orange height strip rising to the station. Old-time engineers lay track on an embankment while flood water rises and stops below the rails.'
+- n: 4
+  start: 17
+  end: 22
+  line: Aam jawab yeh bhi hai ki isse driver ko pata chalta tha ki aage chadhai hai ya dhalaan.
+  on_screen: A steam-engine driver reads a low number on one board and a high number on the next. The track ahead tilts uphill and he shovels in more coal. A tag reads AAM JAWAB.
+- n: 5
+  start: 22
+  end: 25
+  line: Par aaj ke driver is board ke bharose nahi chalte.
+  on_screen: 'A modern cab: the driver follows a gradient chart and his screens. The yellow board slides past the window, ignored.'
+- n: 6
+  start: 25
+  end: 30
+  line: To apne station ki oonchai comment mein likho, dekhte hain sabse ooncha station kiska hai!
+  on_screen: 'End card: a winners'' podium of three station boards with heights, the top step empty with a question mark. Kyun flips to an exclamation mark.'
+  end_card: true

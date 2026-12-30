@@ -1,0 +1,62 @@
+# 5minfact shot file: Short 28, Metro ke darwaze.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 28
+name: Metro ke darwaze
+title: Metro platform ke darwazon ke theek saamne kaise rukti hai?
+lane: A
+status: draft
+estimate:
+  seconds: 38
+  words: 123
+look:
+  subject: he is the commuter standing on the door marker.
+  colour_code: the ATO computer, the balise signal and the braking curve are bright orange. The ATP box is blue.
+  marks: 5MIN METRO on the train and the platform signs.
+comment_trigger: the last line asks what the person in the driver's seat does if a computer stops the train, and metro staff and fans will answer. The script does not answer it, and nothing here is checked against a named Indian metro.
+shots:
+- n: 1
+  start: 0
+  end: 6
+  line: Metro har baar darwazon ke THEEK saamne rukti hai. Driver itna perfect? Aksar yeh driver karta hi nahi!
+  on_screen: 5MIN METRO platform. He stands on the door marker. The train glides in and its doors stop exactly in front of his nose. He measures the gap with his fingers, gobsmacked. In the cab the driver's hands are off the controls.
+- n: 2
+  start: 6
+  end: 9
+  line: 'Yeh kaam ek computer karta hai: ATO, yaani Automatic Train Operation.'
+  on_screen: 'Under the cab floor an orange computer box wakes up. Label: ATO. (beep)'
+  label: ATO
+  sfx: [beep]
+- n: 3
+  start: 9
+  end: 14
+  line: 'Patri par lage chhote transmitter, balise, guzarti train ko batate hain: tum theek yahan ho.'
+  on_screen: 'Track level: small plates lie between the rails. As the train passes each one, an orange ping shoots up into it and a dot on a map snaps into place. Label: BALISE.'
+  label: BALISE
+- n: 4
+  start: 14
+  end: 18
+  line: 'Station se pehle computer hisaab lagata hai: raftaar kitni, doori kitni, brake kab aur kitna.'
+  on_screen: 'The orange computer draws a braking curve on a screen: speed, distance and a brake slider.'
+- n: 5
+  start: 18
+  end: 23
+  line: Brake zyada laga to train pehle ruk jayegi, kam laga to aage nikal jayegi,
+  on_screen: 'Two ghost trains: one brakes too hard and stops short of the marker, one too softly and slides past it. The waiting passengers shuffle sideways, annoyed.'
+- n: 6
+  start: 23
+  end: 28
+  line: isliye computer brake lagataar theek karta hai, aur train nishaan se kuch das centimetre ke andar rukti hai!
+  on_screen: The orange curve wiggles as the computer corrects it, and the real train lands on the marker. A ruler shows the gap in centimetres. (ding)
+  sfx: [ding]
+- n: 7
+  start: 28
+  end: 33
+  line: Phir system jaanchta hai ki train sahi jagah ruki, aur tabhi dono darwaze khulte hain.
+  on_screen: 'The blue ATP box scans the train and the platform: a tick. The train doors and the platform doors slide open together. (chime)'
+  sfx: [chime]
+- n: 8
+  start: 33
+  end: 38
+  line: 'To sawaal: jab computer chala raha hai, to driver ki seat par baitha insaan kya karta hai?'
+  on_screen: 'End card: he peers through the cab window at the driver, who looks back at him. Kyun flips to an exclamation mark.'
+  end_card: true

@@ -1,0 +1,60 @@
+# 5minfact shot file: Short 22, Fingerprint.
+# Draft: the narration is not recorded yet, so the times are estimates at 3.2 words a second.
+short: 22
+name: Fingerprint
+title: Phone ka fingerprint sensor ungli kaise pehchanta hai?
+lane: A
+status: draft
+estimate:
+  seconds: 40
+  words: 128
+look:
+  subject: he is the phone's owner, asleep while a thief tries his luck.
+  colour_code: a cell that senses a ridge glows bright orange. Idle cells are dim blue.
+  marks: the logo on the back of the phone. No real phone brand appears.
+comment_trigger: ends on a what-if, someone pressing your sleeping finger to the phone, that people will argue from experience. The script does not answer it.
+shots:
+- n: 1
+  start: 0
+  end: 6
+  line: Koi aapki ungli ki photo se aapka phone kholna chahe, to khulega? Nahi! Aur wajah kamaal ki hai.
+  on_screen: He snores on the sofa. A masked thief holds a printed photo of a fingertip to his 5min phone. The phone folds its arms and shakes its head, and a red cross lands. The thief is gobsmacked. (buzz)
+  sfx: [buzz]
+- n: 2
+  start: 6
+  end: 12
+  line: Ungli par ubhri lakeeren hain aur beech mein ghaatiyan, aur sensor ke neeche saikdon-hazaron nanhe capacitor, har ek mein thoda charge.
+  on_screen: A giant fingertip in side view, its ridges and valleys like a mountain range, lowers onto a grid of tiny dim-blue cells, each holding a small spark of charge.
+- n: 3
+  start: 12
+  end: 18
+  line: Jahan lakeer chhooti hai, charge badal jata hai, aur ghaati par beech ki hawa se charge lagbhag wahi rehta hai.
+  on_screen: Where a ridge touches, the cell under it flips to orange. Under a valley a cushion of air keeps the cell dim blue.
+- n: 4
+  start: 18
+  end: 22
+  line: Har capacitor padh kar phone ungli ka poora naksha bana leta hai,
+  on_screen: 'Top view: the orange and blue cells build up the full swirl of a fingerprint, like pixels.'
+- n: 5
+  start: 22
+  end: 27
+  line: 'aur usmein khaas nishaan dhoondhta hai: lakeer kahan khatm hoti hai, kahan do mein bant-ti hai.'
+  on_screen: 'The phone circles special points on the swirl: a ridge that ends, a ridge that forks. The dots join up into a constellation. (ding, ding)'
+  sfx: [ding, ding]
+- n: 6
+  start: 27
+  end: 31
+  line: Yeh naksha phone ki ek surakshit chip mein rehta hai, internet par nahi.
+  on_screen: The constellation drops into a vault-shaped chip inside the phone. A cloud reaches for it and gets its hand slapped. (clank)
+  sfx: [clank]
+- n: 7
+  start: 31
+  end: 35
+  line: Aur photo mein to ubhaar hote hi nahin, isiliye sensor dhokha nahi khata!
+  on_screen: 'The flat photo lies on the sensor: no ridges, so every cell stays the same colour. The phone yawns and the thief bawls.'
+- n: 8
+  start: 35
+  end: 40
+  line: 'Ab socho: aap so rahe ho aur koi aapki ungli laga de. Khulega ya nahi?'
+  on_screen: 'End card: he sleeps on, and a hand slowly lifts his finger toward the phone. Kyun flips to an exclamation mark.'
+  end_card: true
